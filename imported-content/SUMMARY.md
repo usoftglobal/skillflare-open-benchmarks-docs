@@ -4,3 +4,4 @@
 * [aipricechart llm pricing reference](aipricechart-llm-pricing-reference.md)
 * [EORMath Methodology & Reference Guide](eormath-methodology-reference-guide.md)
 * [payrolltco Methodology & Reference Guide](payrolltco-methodology-faq.md)
+* [Skillflare Methodology & Reference Guide](skillflare-site-skillflare-methodology-reference-guide.md)
