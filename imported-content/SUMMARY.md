@@ -6,3 +6,4 @@
 * [payrolltco Methodology & Reference Guide](payrolltco-methodology-faq.md)
 * [Skillflare Methodology & Reference Guide](skillflare-site-skillflare-methodology-reference-guide.md)
 * [Grid & Cell Methodology & Reference Guide](gridandcell-grid-cell-methodology-reference-guide.md)
+* [RobotPriceChart Methodology & Reference Guide](robotpricechart-methodology-reference-guide.md)
