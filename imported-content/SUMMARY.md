@@ -9,3 +9,4 @@
 * [RobotPriceChart Methodology & Reference Guide](robotpricechart-methodology-reference-guide.md)
 * [VinSpecsCheck Methodology & Reference Guide](vinspecscheck-methodology-reference-guide.md)
 * [HTSTariff Methodology & Reference Guide](htstariff-methodology-reference-guide.md)
+* [WorkDocGen Methodology & Reference Guide](workdocgen-methodology-reference-guide.md)
