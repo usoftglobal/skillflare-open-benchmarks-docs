@@ -10,3 +10,4 @@
 * [VinSpecsCheck Methodology & Reference Guide](vinspecscheck-methodology-reference-guide.md)
 * [HTSTariff Methodology & Reference Guide](htstariff-methodology-reference-guide.md)
 * [WorkDocGen Methodology & Reference Guide](workdocgen-methodology-reference-guide.md)
+* [LLMBucket Methodology & Reference Guide](llmbucket-methodology-reference-guide.md)
