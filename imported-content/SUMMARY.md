@@ -12,3 +12,4 @@
 * [WorkDocGen Methodology & Reference Guide](workdocgen-methodology-reference-guide.md)
 * [LLMBucket Methodology & Reference Guide](llmbucket-methodology-reference-guide.md)
 * [HomeFairCost Methodology & Reference Guide](homefaircost-methodology-reference-guide.md)
+* [SoloTaxWise Methodology & Reference Guide](solotaxwise-methodology-reference-guide.md)
