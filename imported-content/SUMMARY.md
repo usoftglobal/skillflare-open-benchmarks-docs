@@ -14,3 +14,4 @@
 * [HomeFairCost Methodology & Reference Guide](homefaircost-methodology-reference-guide.md)
 * [SoloTaxWise Methodology & Reference Guide](solotaxwise-methodology-reference-guide.md)
 * [MailBillChart Methodology & Reference Guide](mailbillchart-methodology-reference-guide.md)
+* [PlanBillChart Methodology & Reference Guide](planbillchart-methodology-reference-guide.md)
