@@ -18,3 +18,4 @@
 * [GameHostChart Methodology & Reference Guide](gamehostchart-methodology-reference-guide.md)
 * [SaaSTCO Methodology & Reference Guide](saastco-methodology-reference-guide.md)
 * [TopUpChart Methodology & Reference Guide](topupchart-methodology-reference-guide.md)
+* [CheckoutFee Methodology & Reference Guide](checkoutfee-methodology-reference-guide.md)
