@@ -19,3 +19,4 @@
 * [SaaSTCO Methodology & Reference Guide](saastco-methodology-reference-guide.md)
 * [TopUpChart Methodology & Reference Guide](topupchart-methodology-reference-guide.md)
 * [CheckoutFee Methodology & Reference Guide](checkoutfee-methodology-reference-guide.md)
+* [CloudBillChart Methodology & Reference Guide](cloudbillchart-methodology-reference-guide.md)
