@@ -21,3 +21,4 @@
 * [CheckoutFee Methodology & Reference Guide](checkoutfee-methodology-reference-guide.md)
 * [CloudBillChart Methodology & Reference Guide](cloudbillchart-methodology-reference-guide.md)
 * [Short-Term Rental Fee Math: Airbnb Host-Only 15.5% & Channel Manager](stayfeemath-methodology-reference-guide.md)
+* [Trades Software 12-Month TCO: Methodology & FAQ Guide (US Field Service](fieldcostcheck-methodology-reference-guide.md)
