@@ -25,3 +25,4 @@
 * [Baby Gear Advisor Buying Guide & Spec Evaluation Methodology](babygearadvisor-buying-methodology-guide.md)
 * [Beauty Care Picks Buying Guide & Spec Evaluation Methodology](beautycarepicks-buying-methodology-guide.md)
 * [Car Gear Picks Buying Guide & Spec Evaluation Methodology](cargearpicks-buying-methodology-guide.md)
+* [Bench & Gauge Buying Guide & Spec Evaluation Methodology](benchandgauge-buying-methodology-guide.md)
